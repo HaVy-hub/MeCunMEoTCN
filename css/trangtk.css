@@ -1,0 +1,68 @@
+:root {
+    --primary: #5A8C63;
+    --secondary: #FFEAA7;
+    --dark: #432A2A;
+}
+
+body {
+    font-family: 'Alata', sans-serif;
+    background-color: #f9f9f9;
+}
+
+.hero-header {
+    background: url('img/hero-login.jpg') center/cover no-repeat;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--primary);
+    color: white;
+}
+
+.nav-pills .nav-link {
+    color: var(--dark);
+    margin-bottom: 8px;
+    border-radius: 4px;
+}
+
+.card {
+    border: none;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary);
+    color: var(--dark);
+}
+
+.footer-section {
+    background-color: var(--dark);
+}
+
+.footer-socials a {
+    color: white;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.5);
+    text-decoration: none;
+}
+
+.footer-socials a:hover {
+    background-color: white;
+    color: var(--primary);
+    transform: translateY(-3px);
+}
+
